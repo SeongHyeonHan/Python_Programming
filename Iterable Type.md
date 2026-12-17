@@ -1,23 +1,3 @@
-<style>
-.doc-meta { margin: 0 0 6px; }
-table { border-collapse: collapse; margin: 6px 0 8px; }
-th, td { border: 1px solid rgba(128,128,128,0.7); padding: 3px 8px; text-align: left; vertical-align: top; }
-th { background: rgba(59,130,246,0.22); }
-.box { margin: 8px 0; padding: 4px 10px; border-radius: 4px; }
-.box pre { background: transparent; }
-.key  { border: 2px solid #3b82f6; background: rgba(128,128,128,0.16); }
-.warn { border: 2px solid #ef4444; background: rgba(128,128,128,0.16); }
-.code { border: 2px solid #8b8b8b; background: rgba(128,128,128,0.16); }
-.add  { border: 2px dashed #22a55b; background: transparent; }
-.ans  { border: 2px dashed #a855f7; background: transparent; }
-.req  { border: 2px dashed #f08c00; background: transparent; }
-.t-key { color: #3b82f6; } .t-warn { color: #ef4444; } .t-code { color: inherit; }
-.t-add { color: #22a55b; } .t-ans { color: #a855f7; } .t-req { color: #f08c00; }
-figure { margin: 8px 0; text-align: center; }
-figure svg { max-width: 100%; height: auto; }
-figcaption { font-size: 0.95em; margin-top: 2px; }
-</style>
-
 # Python Iterable 타입
 
 <p class="doc-meta"><b>대상</b> Python 입문자 &nbsp;|&nbsp; <b>기준 시점</b> 2026-12-17 (최신 안정판 Python 3.15.3 / 코드 실행 확인: CPython 3.13.18, 3.15.0b4)</p>
