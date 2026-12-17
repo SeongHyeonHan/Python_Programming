@@ -8,7 +8,7 @@ Python 입문자를 위한 학습 문서 모음이다. 아래 목차의 항목�
 | [03. Iterable 타입](03.%20Iterable%20Type.md) | Container 생성과 접근, Pack/Unpack, 변환 함수, range |
 | [04. Container의 구조와 연산](04.%20Container%20Structure.md) | Slot 구조, Multiple Binding, Slicing, copy |
 
-## 02. [Python Object와 Name Binding](02.%20Object%20NameBinding.md)
+## 02. Python Object와 Name Binding
 
 1. [Object, Class, Instance](02.%20Object%20NameBinding.md#1-object-class-instance)
 2. [Object의 요소와 관련된 built-in 함수](02.%20Object%20NameBinding.md#2-object의-요소와-관련된-built-in-함수)
@@ -20,7 +20,7 @@ Python 입문자를 위한 학습 문서 모음이다. 아래 목차의 항목�
 8. [Name Resolution 동작 확인](02.%20Object%20NameBinding.md#8-name-resolution-동작-확인)
 9. [Namespace에서 Name 제거](02.%20Object%20NameBinding.md#9-namespace에서-name-제거)
 
-## 03. [Python Iterable 타입](03.%20Iterable%20Type.md)
+## 03. Python Iterable 타입
 
 1. [Iterable 타입의 종류](03.%20Iterable%20Type.md#1-iterable-타입의-종류)
 2. [Container 생성](03.%20Iterable%20Type.md#2-container-생성)
@@ -33,7 +33,7 @@ Python 입문자를 위한 학습 문서 모음이다. 아래 목차의 항목�
 9. [Lookup Table 활용](03.%20Iterable%20Type.md#9-lookup-table-활용)
 10. [range 함수](03.%20Iterable%20Type.md#10-range-함수)
 
-## 04. [Python Container의 구조와 연산](04.%20Container%20Structure.md)
+## 04. Python Container의 구조와 연산
 
 1. [Container의 Slot 구조](04.%20Container%20Structure.md#1-container의-slot-구조)
 2. [str Container의 구조](04.%20Container%20Structure.md#2-str-container의-구조)
