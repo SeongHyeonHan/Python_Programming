@@ -1899,10 +1899,6 @@ l = [1,2]
 
 # print(fee)
 
-input_num = int(input())
-array_list = [[y for y in input().split()] for i in range(input_num)]
-
-
 ############################################################
 # [9-9] for 문의 구성
 ############################################################
@@ -1946,7 +1942,11 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # def my_sum(y) :
 #     #코드 작성
-#
+#     sum = 0;
+#     for i in y :
+#         sum += i
+#     return sum
+
 # x = map(int, input().split())
 # print(my_sum(x))
 
@@ -1955,8 +1955,14 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # t = ('kim','lee','park','kim','song','lee')
-#
+# name_input = input()
+
+# tuple_index = 0
 # # 코드 작성
+# for i in t :
+#     if i == name_input :
+#         print(tuple_index)
+#     tuple_index += 1
 
 ############################################################
 # [9-13-1] 귤 판매 시즌2 : comprehensions
@@ -1976,9 +1982,12 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 # n = int(input())
 # x = map(int, input().split())
 # box = []
-#
+
 # # 코드 작성
-#
+# for i in x:
+#     if(i >= 10) :
+#         box.append(i)
+
 # print(len(box))
 # print(*box)
 
@@ -1996,31 +2005,53 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # 코드 작성
-
+# for i in range(5) :
+#     for j in range(i + 1) :
+#          print('*', end='')
+#     print()
 ############################################################
 # [9-15-2] 별 찍기 2
 ############################################################
-
 # 코드 작성
-
+# for i in range(5,0,-1) :
+#     for j in range(i) :
+#         print('*', end='')
+#     print()
 ############################################################
 # [9-15-3] 별 찍기 3
 ############################################################
-
 # 코드 작성
-
+# for i in range(5) :
+#     for j in range(4 - i) :
+#         print(' ',end='')
+#     for j in range(i + 1) :
+#         print('*', end='')
+#     print()
 ############################################################
 # [9-15-4] 별 찍기 4
 ############################################################
 
 # 코드 작성
-
+# for i in range(5) :
+#     for j in range(i) :
+#         print(' ', end='')
+#     for j in range(5 - i) :
+#         print('*',end='')
+#     print()
 ############################################################
 # [9-15-5] 별 찍기 5
 ############################################################
 
 # 코드 작성
-
+# start_value = 1
+# for i in range(5, 10) :
+#     room_value = i - start_value
+#     for j in range(room_value) :
+#         print(' ',end='')
+#     for j in range(start_value) :
+#         print('*', end='')
+#     start_value += 2
+#     print()
 ############################################################
 # [9-16-1] 이차원 튜플의 아이템 인쇄 1
 ############################################################
@@ -2050,8 +2081,16 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # t = ((1,2,3,4),(5,6,7,8),(9,10,11,12))
-#
+
 # # 코드 작성
+# zip_tuple = tuple(zip(t[0],t[1],t[2]))
+# for i in zip_tuple :
+#     for j in i:
+#         print(j, end=' ')
+# print()
+# for i in range(len(t[0])) :
+#     for j in t:
+#         print(j[i], end=' ')
 
 ############################################################
 # [9-18] break, continue의 동작
@@ -2069,9 +2108,18 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # m, n = map(int, input().split())
 # l = []
-#
-# # 코드 작성
 
+# # 코드 작성
+# if((m > n) or (m < 0) or (n < 0)) :
+#     print('Error')
+# else :
+#     for i in range(m,n+1) :
+#         if(len(l) == 10) :
+#             break
+#         if(i % 3 == 0 and i % 5 == 0) :
+#             l.append(i)
+#     print(len(l))
+#     print(*l)
 
 ############################################################
 # [9-20] 알밤을 분류하여 담는 바구니
@@ -2079,11 +2127,26 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # l1 = []
 # l2 = []
-#
-# m, n = map(int, input().split())
-#
-# # 코드 작성
 
+# m, n = map(int, input().split())
+
+# # 코드 작성
+# if((m > n) or (m < 0) or (n < 0)) :
+#     print('Error')
+# else :
+#     for i in range(m,n+1) :
+#         if(i % 3 == 0 and i % 5 == 0) :
+#             l1.append(i)
+#         elif(i%3 == 0) :
+#             l1.append(i)
+#         elif(i % 5 == 0) :
+#             l2.append(i)
+#         else :
+#             continue
+#     print(len(l1))
+#     print(*l1)
+#     print(len(l2))
+#     print(*l2)
 
 ############################################################
 # [9-21] 소수 판별 함수의 동작
@@ -2106,7 +2169,7 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # i = 2000
 # print('[1]', i)
-#
+
 # for i in [1,2]:
 #     print('  [2]', i)
 #     i = 200
@@ -2119,7 +2182,7 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # i = 200
 # print('[1]', i)
-#
+
 # for i in [1,2,3]:
 #     i += 20
 #     print('  [2]', i)
@@ -2141,7 +2204,7 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # a = 0
-#
+
 # while a < 5 :
 #     if a > 4 :
 #         break
@@ -2167,7 +2230,14 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # 코드 작성
-
+# while True:
+#     input_text = input()
+#     if(input_text == 'X') :
+#         print('EXIT')
+#         break
+#     else:
+#         print('ERROR')
+#         continue
 
 ############################################################
 # [10-1] list Method 이해
@@ -2204,13 +2274,20 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 ############################################################
 
 # a = [1,4,7,10]
-#
+
 # while True:
-#     m = int(input())
-#
-#     # 코드 작성
-#
-#     print(a)
+#    m = int(input())
+
+#    # 코드 작성
+#    if(m == 0):
+#       break
+#    for idx,number in enumerate(a):
+#       if(m < number) :
+#          a.insert(idx, m)
+#          break
+#       elif(m > a[len(a) - 1]) :
+#          a.append(m)
+#    print(a)
 
 ############################################################
 # [10-11] set 연산자 및 메서드 동작 이해
@@ -2233,9 +2310,9 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 
 # x = ('kim', 'lee', 'park', 'song', 'moon', 'lew')
 # y = ('min', 'park', 'kong', 'mo', 'lew')
-#
+
 # # 코드 작성
-#
+# num = len(set(x) & set(y))
 # print( num )
 
 ############################################################
@@ -2275,14 +2352,14 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 #     a = 200
 # except NameError :
 #    print('NameError 1')
-#
+
 # try :
 #     a = b
 # except NameError :
 #     print('NameError 2')
 #     b = 50
 #     a = b
-#
+
 # print(a, b)
 
 ############################################################
@@ -2316,9 +2393,10 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 #     a = int('3.14')
 # except Exception as e :
 #     print(type(e))
-#     print(type(e).__name__, e)
+#     print(type(e).__name__)
+#     print(e)
 #     a = int(3.14)
-#
+
 # print(a)
 
 ############################################################
@@ -2351,6 +2429,18 @@ array_list = [[y for y in input().split()] for i in range(input_num)]
 #     a += 40
 
 # print(a)
+
+s = input()
+t = input()
+slice_range = 0
+count = 0
+for i in range(len(s)) :
+    slice_range = i + len(t)
+    if(slice_range > len(s)) :
+        break;
+    if(t == s[i:slice_range]) :
+        count += 1
+print(count)
 
 ############################################################
 # [11-17-1] 다양한 오류 대응
