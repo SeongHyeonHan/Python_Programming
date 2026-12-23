@@ -2575,18 +2575,17 @@ l = [1,2]
 
 # class Mart_Calc :
 #     s = 0
-#
+
 #     def add(self, x) :
 #         self.s += x
-#
+
 # usr1 = Mart_Calc()
-#
 # print(type(Mart_Calc))
 # print(type(usr1))
-#
+
 # Mart_Calc.add(usr1, 50)
 # usr1.add(10)
-#
+
 # print(usr1.s)
 # print(Mart_Calc.s)
 
@@ -2639,22 +2638,22 @@ l = [1,2]
 ############################################################
 # [12-5] Class의 Namespace 동작
 ############################################################
-
+# import pprint as pp
 # class CLS :
 #     a = 10
-#
+
 #     def f1(self, x) :
 #         self.a += x
 #         b = self.a
-#
+
 #     def f2(self, x) :
 #         self.a += x
 #         b = self.a
-#
+
 # c = CLS()
 # c.f1(20)
 # c.f2(200)
-#
+
 # print(c.a, CLS.a)
 
 ############################################################
