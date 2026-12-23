@@ -2430,18 +2430,6 @@ l = [1,2]
 
 # print(a)
 
-s = input()
-t = input()
-slice_range = 0
-count = 0
-for i in range(len(s)) :
-    slice_range = i + len(t)
-    if(slice_range > len(s)) :
-        break;
-    if(t == s[i:slice_range]) :
-        count += 1
-print(count)
-
 ############################################################
 # [11-17-1] 다양한 오류 대응
 ############################################################
@@ -2502,10 +2490,10 @@ print(count)
 
 # def add(a, b):
 #     return 'add?'
-#
+
 # import my_module as mm
 # from my_module import add
-#
+
 # print(add(3,4))
 # print(mm.add(3,4), mm.sub(3,4))
 
@@ -2520,10 +2508,10 @@ print(count)
 ############################################################
 
 # import pprint as pp
-#
+
 # import my_module as mm
 # from my_module import add
-#
+
 # pp.pprint(globals())
 
 ############################################################
